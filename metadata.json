@@ -1,0 +1,7 @@
+{
+  "name": "GazeboGlobal Connect",
+  "description": "A professional tool for gazebo manufacturers to discover global WhatsApp groups, industry communities, and landscape design networks using AI-powered search grounding.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
